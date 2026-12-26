@@ -153,7 +153,7 @@ export default function AboutPage() {
       </section>
 
       <BookingCTA
-        image={images.barcelonaCoast}
+        image={images.barcelonaSkyline}
         eyebrow="Join us"
         title="Discover the stories behind Barcelona"
         text="Browse our tours and book your place, or contact us with any questions."

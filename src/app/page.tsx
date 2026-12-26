@@ -62,13 +62,13 @@ export default function HomePage() {
       <section className="relative isolate flex min-h-[480px] overflow-hidden bg-ink md:h-[100svh] md:min-h-[600px]">
         {/* Desktop/tablet: wide skyline. Phones: portrait photo that fills the screen. */}
         <Image
-          src={images.barcelonaSkyline.src}
-          alt={images.barcelonaSkyline.alt}
+          src={images.barcelonaPanorama.src}
+          alt={images.barcelonaPanorama.alt}
           fill
           priority
           quality={85}
           sizes="(min-width: 768px) 100vw, 10vw"
-          className="-z-10 hidden object-cover object-[60%_70%] md:block"
+          className="-z-10 hidden object-cover object-center md:block"
         />
         <Image
           src={images.sagradaNight.src}
@@ -281,7 +281,7 @@ export default function HomePage() {
       <Testimonials />
 
       <BookingCTA
-        image={images.barcelonaPanorama}
+        image={images.barcelonaCoast}
         title={<>Your Barcelona story <em className="italic text-gold-light">starts here</em></>}
         text="Choose from four guided tours across Barcelona and Montserrat and book your place in a few simple steps."
       >
