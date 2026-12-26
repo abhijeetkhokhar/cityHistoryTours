@@ -116,9 +116,14 @@ export const tours: Tour[] = [
       "Food and drinks",
       "Gratuities",
     ],
-    duration: null,
-    meetingPoint: null,
-    price: null,
+    duration: "1 hour 30 minutes",
+    meetingPoint: {
+      name: "Inside the Ringels souvenir shop",
+      address: "C/ de Mallorca, 418, 08013 Barcelona",
+      notes: "Your guide will meet you inside the souvenir shop. Please arrive a few minutes before your start time.",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=C/%20de%20Mallorca%2C%20418%2C%2008013%20Barcelona",
+    },
+    price: "From €49 per person",
     languages: [],
     itinerary: [
       {
@@ -264,9 +269,14 @@ export const tours: Tour[] = [
       "Food and drinks",
       "Gratuities",
     ],
-    duration: null,
-    meetingPoint: null,
-    price: null,
+    duration: "60–75 minutes",
+    meetingPoint: {
+      name: "Ctra. del Carmel, 23",
+      address: "Ctra. del Carmel, 23, 08024 Barcelona, Spain",
+      notes: "Do not follow any navigation app that routes you through the park itself — the meeting point is reached from the street outside the park.",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Ctra.%20del%20Carmel%2C%2023%2C%2008024%20Barcelona%2C%20Spain",
+    },
+    price: "From €25 per person",
     languages: [],
     itinerary: [
       {
@@ -412,9 +422,14 @@ export const tours: Tour[] = [
       "Food and drinks",
       "Gratuities",
     ],
-    duration: null,
-    meetingPoint: null,
-    price: null,
+    duration: "1 hour 30 minutes",
+    meetingPoint: {
+      name: "Plaça de Catalunya — Fountain of the Six Putti",
+      address: "Pl. de Catalunya, 31, L'Eixample, 08002 Barcelona",
+      notes: "Your guide will meet you in front of the Fountain of the Six Putti. Please arrive a few minutes before your start time.",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Pl.%20de%20Catalunya%2C%2031%2C%20L%27Eixample%2C%2008002%20Barcelona",
+    },
+    price: "From €24 per person",
     languages: [],
     itinerary: [
       {
@@ -561,9 +576,9 @@ export const tours: Tour[] = [
       "Food and drinks",
       "Gratuities",
     ],
-    duration: null,
+    duration: "6–9 hours",
     meetingPoint: null,
-    price: null,
+    price: "From €39 per person",
     languages: [],
     itinerary: [
       {

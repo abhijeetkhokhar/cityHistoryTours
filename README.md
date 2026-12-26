@@ -83,7 +83,7 @@ src/
   config/site.ts       Company name, contact details, socials, testimonials
   config/booking.ts    Booking URL per tour
   data/tours.ts        All tour content (single source of truth)
-  data/images.ts       Photo library with alt text and photographer credits
+  data/images.ts       Photo library with alt text and image sizes
   lib/                 SEO helpers and shared form validation
 public/images/         Optimised photography
 ```
@@ -91,7 +91,7 @@ public/images/         Optimised photography
 To add a tour, add an entry to `src/data/tours.ts` and a booking URL in `src/config/booking.ts`. The card, the detail page, the related-tour links and the sitemap entry are all generated from that.
 
 ## Photography
-All photos are from [Unsplash](https://unsplash.com) and free to use under the [Unsplash License](https://unsplash.com/license). Photographer credits are stored in `src/data/images.ts` and shown in each tour's gallery lightbox. You can replace them at any time with your own photos.
+Photos live in `public/images/` and are listed in `src/data/images.ts` with their alt text and size. To replace one, overwrite the file with the same name, or add a new entry and use it in `src/data/tours.ts`.
 
 ## SEO and accessibility
 - Every page has its own title, description and canonical URL, plus Open Graph and Twitter tags.

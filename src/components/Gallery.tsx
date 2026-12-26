@@ -85,7 +85,7 @@ export function Gallery({ images, title }: { images: SiteImage[]; title: string 
               <figcaption className="mt-4 text-center text-sm text-white/80">
                 {current.alt}
                 <span className="block text-xs text-white/50">
-                  Photo: {current.credit} / Unsplash · {index + 1} of {images.length}
+                  {index + 1} of {images.length}
                 </span>
               </figcaption>
             </figure>

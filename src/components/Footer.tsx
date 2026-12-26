@@ -136,17 +136,6 @@ export function Footer() {
           <p>
             © {year} {siteConfig.name}. All rights reserved.
           </p>
-          <p>
-            Photography via{" "}
-            <a
-              href="https://unsplash.com/license"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-white"
-            >
-              Unsplash
-            </a>
-          </p>
         </div>
       </Container>
     </footer>

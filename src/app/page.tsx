@@ -59,20 +59,30 @@ export default function HomePage() {
   return (
     <>
       {/* ── Hero ─────────────────────────────────────────────── */}
-      <section className="relative isolate flex h-[100svh] min-h-[600px] overflow-hidden bg-ink">
+      <section className="relative isolate flex min-h-[480px] overflow-hidden bg-ink md:h-[100svh] md:min-h-[600px]">
+        {/* Desktop/tablet: wide skyline. Phones: portrait photo that fills the screen. */}
         <Image
           src={images.barcelonaSkyline.src}
           alt={images.barcelonaSkyline.alt}
           fill
           priority
           quality={85}
-          sizes="100vw"
-          className="-z-10 object-cover object-[60%_70%]"
+          sizes="(min-width: 768px) 100vw, 10vw"
+          className="-z-10 hidden object-cover object-[60%_70%] md:block"
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/40 to-black/45" />
-        <Container className="flex flex-col pb-8 pt-20 sm:pb-10">
-          {/* Text block centred vertically in the space between the navbar and the tour links */}
-          <div className="flex flex-1 items-center py-10">
+        <Image
+          src={images.sagradaNight.src}
+          alt={images.sagradaNight.alt}
+          fill
+          priority
+          quality={85}
+          sizes="(max-width: 767px) 100vw, 10vw"
+          className="-z-10 object-cover object-[50%_30%] md:hidden"
+        />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/60 to-black/50 md:from-black/80 md:via-black/40 md:to-black/45" />
+        <Container className="flex flex-col pb-12 pt-28 md:pb-10 md:pt-20">
+          {/* Phones: compact banner with text at the bottom, like the other pages. Larger screens: full-screen, text centred. */}
+          <div className="flex flex-1 items-end md:items-center md:py-10">
           <div className="max-w-3xl animate-fade-up">
             <p className="eyebrow eyebrow-light">Barcelona · Montserrat</p>
             <h1 className="t-display mt-3 !text-white">
