@@ -422,14 +422,14 @@ export const tours: Tour[] = [
       "Food and drinks",
       "Gratuities",
     ],
-    duration: "1 hour 30 minutes",
+    duration: "2.5–4 hours",
     meetingPoint: {
-      name: "Plaça de Catalunya — Fountain of the Six Putti",
-      address: "Pl. de Catalunya, 31, L'Eixample, 08002 Barcelona",
-      notes: "Your guide will meet you in front of the Fountain of the Six Putti. Please arrive a few minutes before your start time.",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=Pl.%20de%20Catalunya%2C%2031%2C%20L%27Eixample%2C%2008002%20Barcelona",
+      name: "Outside the Movistar Centre",
+      address: "Carrer de Fontanella, 2, 08002 Barcelona",
+      notes: "The exact meeting details and start time are in your booking confirmation. Please arrive a few minutes early.",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Movistar%20Centre%2C%20Carrer%20de%20Fontanella%2C%202%2C%2008002%20Barcelona",
     },
-    price: "From €24 per person",
+    price: "From €18 per person",
     languages: [],
     itinerary: [
       {

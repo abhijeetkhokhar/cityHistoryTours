@@ -15,7 +15,8 @@ export const bookingUrls: Record<string, string> = {
     "https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-tour-t451750/",
   "park-guell-tour":
     "https://www.getyourguide.com/barcelona-l45/barcelona-park-guell-guided-tour-t419045/",
-  "barcelona-walking-tour": "",
+  "barcelona-walking-tour":
+    "https://www.getyourguide.com/barcelona-l45/barcelona-old-town-and-gothic-quarter-walking-tour-t61664/",
   "montserrat-tour-from-barcelona":
     "https://www.getyourguide.com/barcelona-l45/barcelona-montserrat-tour-with-optional-winelunch-t382639/",
 };
